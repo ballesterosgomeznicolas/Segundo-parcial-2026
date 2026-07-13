@@ -174,3 +174,83 @@ form button {
     background-color: #333;
     color: #fff;
 }
+
+/* ===============================
+   GALERÍA DE OBRAS - MULTIMEDIA
+   =============================== */
+
+.galeria {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+}
+
+.galeria h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Botón para cambiar diseño */
+#btnCambiarDiseño {
+    display: block;
+    margin: 0 auto 20px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+}
+
+#btnCambiarDiseño:hover {
+    background-color: #0073e6;
+}
+
+/* Contenedor de obras generado por JavaScript */
+#contenedorGaleria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Tarjeta individual de cada obra */
+.obra {
+    width: 30%;
+    min-width: 220px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.obra img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.obra h3 {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.obra p {
+    margin: 5px 0;
+}
+
+/* ===============================
+   CAMBIO DE TAMAÑO DE GALERÍA
+   Activado por JavaScript
+   =============================== */
+
+.galeria-pequena .obra {
+    width: 18%;
+    min-width: 120px;
+}
+
+.galeria-pequena .obra img {
+    width: 80%;
+}
