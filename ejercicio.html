@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laurie Anderson - Ejercicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Abel&family=Glegoo:wght@400;700&family=Milonga&family=Permanent+Marker&display=swap" rel="stylesheet">>
+</head>
+<body>
+<div class="contenedor">
+    <header>
+        <h1>Ejercicio: Repositorio de grabaciones</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+            <li><a href="ejercicio.html">Ejercicio</a></li>
+        </ul>
+    </nav>
+
+    <!-- Formulario del ejercicio -->
+    <form id="formEjercicio">
+        <label for="cantidadObras">Cantidad de obras (≥3):</label>
+        <input type="number" id="cantidadObras" min="3" required>
+        <button type="button" id="btnIngresarObras">Ingresar obras</button>
+
+        <div id="obrasContainer"></div>
+
+        <label for="tiempoTransferencia">Tiempo estimado de transferencia por MB (ms, ≥10):</label>
+        <input type="number" id="tiempoTransferencia" min="10" disabled required>
+
+        <label for="costoAlmacenamiento">Costo mensual por MB (≥15):</label>
+        <input type="number" id="costoAlmacenamiento" min="15" disabled required>
+
+        <div class="botonera">
+            <button type="button" id="btnCalcular" disabled>Calcular resultados</button>
+            <button type="button" id="btnReiniciar">Reiniciar</button>
+        </div>
+    </form>
+
+    <!-- Div para mostrar resultados -->
+    <div id="resultados"></div>
+
+    <footer>
+        Para contactarse escribir a <a href="mailto:laurie@artedigital.com">laurie@artedigital.com</a>
+    </footer>
+</div>
+
+<script src="js/ejercicio.js"></script>
+</body>
+</html>
