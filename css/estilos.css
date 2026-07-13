@@ -143,7 +143,14 @@ form button {
     flex-wrap: wrap;
 }
 
-.dos-columnas article {
+.dos-columnas article:first-child {
+    flex: 1;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.dos-columnas article:last-child {
     flex: 2;
     background-color: #f9f9f9;
     padding: 15px;
